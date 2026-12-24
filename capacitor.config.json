@@ -1,0 +1,6 @@
+{
+  "appId": "com.snapshrink.offlineapp",
+  "appName": "SnapShrink",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
